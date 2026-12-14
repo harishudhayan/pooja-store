@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3b2116" />
+  <title>Divya Pooja — Traditional Pooja Essentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--brown:#3b2116;--brown2:#603923;--tan:#b8895d;--cream:#fbf5e9;--paper:#f3e8d6;--gold:#c89b54;--ink:#2c211a}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--cream);color:var(--ink);font-family:Poppins,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}
+    .topline{background:#28150f;color:#f5dfb9;text-align:center;padding:9px 12px;font-size:11px;letter-spacing:1.5px}
+    header{position:sticky;top:0;z-index:50;background:rgba(59,33,22,.97);color:#fff;box-shadow:0 5px 24px #24140f22}
+    .nav{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px;gap:20px}
+    .brand{display:flex;align-items:center;gap:10px;color:#f5d9a6;text-decoration:none}.brand-mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:23px}.brand strong{display:block;font:700 25px 'Cormorant Garamond',serif;letter-spacing:1px}.brand small{display:block;font-size:9px;letter-spacing:2px;color:#e7c99a}
+    nav{display:flex;gap:27px}nav a{color:#f8ead7;text-decoration:none;font-size:12px;transition:.25s}nav a:hover{color:#e8b96d}
+    .cart-btn{border:1px solid #c99c62;background:transparent;color:#ffe5bb;padding:10px 15px;border-radius:30px;font-size:12px}.cart-count{background:#d6a65d;color:#321c12;border-radius:50%;padding:2px 7px;margin-left:5px;font-weight:700}
+    .hero{min-height:590px;position:relative;display:flex;align-items:center;overflow:hidden;background:linear-gradient(90deg,rgba(35,18,11,.88),rgba(50,26,15,.62),rgba(35,18,11,.1)),url('https://images.unsplash.com/photo-1604608672516-5f9c3b7f4a3d?auto=format&fit=crop&w=2000&q=85') center/cover}
+    .hero:after{content:"";position:absolute;inset:14px;border:1px solid #d6ad6b66;pointer-events:none}
+    .hero-inner{max-width:1200px;width:100%;margin:auto;padding:90px 8%;position:relative;z-index:1;color:#fff}
+    .eyebrow{color:#e7bd7b;text-transform:uppercase;letter-spacing:4px;font-size:11px}.hero h1{font:600 clamp(48px,7vw,86px)/.98 'Cormorant Garamond',serif;max-width:650px;margin:18px 0}.hero p{max-width:490px;color:#f4e4d0;line-height:1.9;font-size:14px}.gold-btn{display:inline-block;margin-top:22px;padding:14px 27px;background:var(--gold);color:#2d190f;text-decoration:none;border:0;font-weight:600;font-size:12px;letter-spacing:1px;transition:.3s}.gold-btn:hover{background:#edc987;transform:translateY(-3px);box-shadow:0 10px 25px #0003}
+    .trust{display:grid;grid-template-columns:repeat(3,1fr);max-width:1050px;margin:-34px auto 0;position:relative;z-index:2;background:#fffaf1;box-shadow:0 12px 35px #40271616}.trust div{text-align:center;padding:23px 12px;border-right:1px solid #eadcc8}.trust div:last-child{border:0}.trust b{display:block;color:var(--brown);font:600 21px 'Cormorant Garamond',serif}.trust span{font-size:10px;color:#8b735e;letter-spacing:1px}
+    section{padding:85px 22px}.section-head{text-align:center;margin:0 auto 38px}.section-head span{color:#a77843;letter-spacing:3px;font-size:10px;text-transform:uppercase}.section-head h2{font:600 clamp(34px,5vw,49px) 'Cormorant Garamond',serif;color:var(--brown);margin:8px 0}.section-head p{font-size:12px;color:#897968}
+    .products-wrap{max-width:1200px;margin:auto}.filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:30px}.filter{border:1px solid #d9c5aa;background:transparent;color:#694832;border-radius:30px;padding:9px 17px;font-size:11px}.filter.active,.filter:hover{background:var(--brown);color:#fff;border-color:var(--brown)}
+    .products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.product{background:#fffdf8;border:1px solid #eee2d0;transition:.35s;position:relative;overflow:hidden}.product:hover{transform:translateY(-8px);box-shadow:0 18px 38px #4b2d191c}.product img{width:100%;height:230px;object-fit:cover;display:block;background:#eadbc5}.product-info{padding:17px}.category{font-size:9px;letter-spacing:1.5px;color:#a27b51;text-transform:uppercase}.product h3{font:600 22px 'Cormorant Garamond',serif;color:var(--brown);margin:7px 0}.desc{font-size:10px;color:#8d7a68;min-height:32px}.price-row{display:flex;align-items:center;justify-content:space-between;margin-top:14px}.price{font-weight:600;color:#4b2c1b;font-size:14px}.add{border:0;background:var(--brown);color:#fff;padding:9px 12px;font-size:10px;transition:.2s}.add:hover{background:#8a5735}
+    .ritual{background:#eee2cf;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px}.ritual img{width:100%;height:430px;object-fit:cover}.ritual-copy{max-width:480px}.ritual-copy .eyebrow{color:#986b3d}.ritual-copy h2{font:600 48px/1 'Cormorant Garamond',serif;color:var(--brown)}.ritual-copy p{font-size:13px;line-height:2;color:#715d4a}
+    .banner{background:linear-gradient(#321b12d9,#321b12d9),url('https://images.unsplash.com/photo-1606293926075-69a00db0f3e8?auto=format&fit=crop&w=1800&q=85') center/cover;text-align:center;color:#fff;padding:78px 20px}.banner h2{font:600 48px 'Cormorant Garamond',serif;margin:8px}.banner p{font-size:12px;color:#efdfca}
+    footer{background:#28160f;color:#e9d8c4;padding:55px 22px 20px}.footer-grid{max-width:1150px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:45px}.footer-grid h3{font:600 25px 'Cormorant Garamond',serif;color:#e7bd7b}.footer-grid p,.footer-grid a{font-size:11px;line-height:2;color:#c7b29d;text-decoration:none;display:block}.copyright{text-align:center;border-top:1px solid #ffffff20;margin:35px auto 0;padding-top:18px;font-size:10px;color:#a8907a}
+    .reveal{opacity:0;transform:translateY(35px);transition:opacity .8s ease,transform .8s ease}.reveal.show{opacity:1;transform:translateY(0)}
+    .overlay{position:fixed;inset:0;background:#160c08a8;z-index:90;opacity:0;visibility:hidden;transition:.3s}.overlay.open{opacity:1;visibility:visible}.cart-panel{position:fixed;z-index:100;right:-440px;top:0;height:100%;width:min(420px,100%);background:#fffaf1;transition:.35s;padding:25px;display:flex;flex-direction:column;box-shadow:-10px 0 35px #0002}.cart-panel.open{right:0}.cart-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e8d9c5;padding-bottom:15px}.cart-head h2{font:600 30px 'Cormorant Garamond',serif;color:var(--brown);margin:0}.close{border:0;background:none;font-size:25px;color:var(--brown)}.cart-items{overflow:auto;flex:1;padding:15px 0}.cart-item{display:grid;grid-template-columns:65px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #eee2d0}.cart-item img{width:65px;height:65px;object-fit:cover}.cart-item b{font:600 17px 'Cormorant Garamond',serif}.cart-item small{display:block;color:#8c755f;font-size:11px}.qty{display:flex;align-items:center;gap:8px;margin-top:7px}.qty button{border:1px solid #d7c3a8;background:transparent;width:23px;height:23px}.remove{border:0;background:none;color:#9a5d40;font-size:11px}.cart-bottom{border-top:1px solid #e8d9c5;padding-top:16px}.total{display:flex;justify-content:space-between;font-weight:600;margin-bottom:12px}.checkout{width:100%;padding:14px;border:0;background:var(--brown);color:#fff;letter-spacing:1px;font-size:11px}
+    .modal{position:fixed;z-index:110;inset:0;display:none;place-items:center;background:#160c08a8;padding:18px}.modal.open{display:grid}.modal-card{background:#fffaf1;padding:28px;width:min(480px,100%);max-height:90vh;overflow:auto}.modal-card h2{font:600 30px 'Cormorant Garamond',serif;color:var(--brown);margin:0 0 5px}.modal-card p{font-size:11px;color:#806d5a}.modal-card label{display:block;font-size:10px;margin:13px 0 5px;color:#65462f}.modal-card input,.modal-card textarea{width:100%;padding:11px;border:1px solid #dfcfb8;background:#fff;font-size:12px}.modal-card textarea{min-height:65px}.modal-actions{display:flex;gap:10px;margin-top:18px}.modal-actions button{flex:1;padding:12px;border:0}.cancel{background:#eadfce;color:#4c3425}.place{background:var(--brown);color:white}
+    .toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#2f1b12;color:#fff;padding:12px 20px;font-size:11px;opacity:0;transition:.3s;z-index:130;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
+    @media(max-width:900px){.products{grid-template-columns:repeat(2,1fr)}nav{gap:13px}.ritual{gap:25px}.ritual-copy h2{font-size:38px}}
+    @media(max-width:620px){.nav{padding:11px 15px;flex-wrap:wrap}.brand strong{font-size:22px}nav{order:3;width:100%;justify-content:center;padding-top:8px;border-top:1px solid #ffffff20}nav a{font-size:10px}.hero{min-height:520px}.hero-inner{padding:70px 9%}.trust{margin:0;grid-template-columns:1fr}.trust div{border-right:0;border-bottom:1px solid #eadcc8;padding:14px}.products{grid-template-columns:1fr 1fr;gap:10px}.product img{height:155px}.product-info{padding:11px}.product h3{font-size:18px}.desc{font-size:9px}.add{padding:8px}.ritual{grid-template-columns:1fr;padding:55px 20px}.ritual img{height:280px}.ritual-copy h2{font-size:40px}.footer-grid{grid-template-columns:1fr;gap:20px}.banner h2{font-size:38px}section{padding:65px 15px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="topline">✦ PURE & TRADITIONAL POOJA ESSENTIALS · MADE FOR YOUR SACRED MOMENTS ✦</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home"><span class="brand-mark">ॐ</span><span><strong>Divya Pooja</strong><small>TRADITIONAL STORE</small></span></a>
+      <nav><a href="#home">HOME</a><a href="#shop">SHOP</a><a href="#story">OUR STORY</a><a href="#contact">CONTACT</a></nav>
+      <button class="cart-btn" onclick="openCart()">BAG <span class="cart-count" id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="eyebrow">Bring home the blessings</div>
+        <h1>Make every prayer a beautiful tradition.</h1>
+        <p>Discover thoughtfully selected pooja essentials, sacred décor and everyday worship products for your home and temple.</p>
+        <a class="gold-btn" href="#shop">EXPLORE THE COLLECTION&nbsp; →</a>
+      </div>
+    </section>
+
+    <div class="trust reveal">
+      <div><b>Traditional Quality</b><span>SELECTED WITH CARE</span></div>
+      <div><b>Carefully Packed</b><span>SAFE DELIVERY TO YOUR HOME</span></div>
+      <div><b>Made for Devotion</b><span>FOR EVERY SACRED MOMENT</span></div>
+    </div>
+
+    <section id="shop">
+      <div class="section-head reveal"><span>Our collection</span><h2>Shop Pooja Essentials</h2><p>Everything you need to make your daily pooja special.</p></div>
+      <div class="products-wrap">
+        <div class="filters reveal">
+          <button class="filter active" data-filter="all">All Products</button>
+          <button class="filter" data-filter="lamps">Brass & Lamps</button>
+          <button class="filter" data-filter="incense">Incense</button>
+          <button class="filter" data-filter="pooja">Pooja Items</button>
+          <button class="filter" data-filter="decor">Decor</button>
+        </div>
+        <div class="products" id="products"></div>
+      </div>
+    </section>
+
+    <section class="ritual" id="story">
+      <img class="reveal" src="https://images.unsplash.com/photo-1604608672516-5f9c3b7f4a3d?auto=format&fit=crop&w=1000&q=85" alt="Traditional Indian prayer setup with lamps">
+      <div class="ritual-copy reveal"><div class="eyebrow">A little devotion, every day</div><h2>Tradition lives in the little things.</h2><p>From the gentle glow of a brass diya to the fragrance of incense, every detail adds meaning to your prayer. At Divya Pooja, we bring together essentials that help you create a peaceful and welcoming sacred space.</p><a class="gold-btn" href="#shop">SHOP THE COLLECTION</a></div>
+    </section>
+
+    <section class="banner reveal"><div class="eyebrow">For your home · For your faith</div><h2>Let your devotion shine.</h2><p>Thoughtful essentials for daily worship and festive celebrations.</p><a class="gold-btn" href="#shop">FIND YOUR PO0JA ESSENTIALS</a></section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-grid">
+      <div><h3>Divya Pooja</h3><p>Traditional pooja essentials for every home. Bringing devotion, beauty and tradition together.</p></div>
+      <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#shop">Shop products</a><a href="#story">Our story</a></div>
+      <div><h3>Contact Us</h3><p>WhatsApp: +91 00000 00000</p><p>Email: hello@yourstore.com</p><p>Business hours: Mon–Sat, 9 AM–6 PM</p></div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Divya Pooja. Replace with your business details. All rights reserved.</div>
+  </footer>
+
+  <div class="overlay" id="overlay" onclick="closeCart()"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Shopping cart">
+    <div class="cart-head"><h2>Your Shopping Bag</h2><button class="close" onclick="closeCart()">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-bottom"><div class="total"><span>Subtotal</span><span id="cartTotal">₹0</span></div><button class="checkout" onclick="openCheckout()">PROCEED TO CHECKOUT</button></div>
+  </aside>
+
+  <div class="modal" id="checkoutModal">
+    <div class="modal-card">
+      <button class="close" style="float:right" onclick="closeCheckout()">×</button>
+      <h2>Delivery Details</h2><p>Enter your details to prepare your order.</p>
+      <form id="checkoutForm">
+        <label>Full name</label><input name="name" required placeholder="Your name">
+        <label>Mobile number</label><input name="phone" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number">
+        <label>Email (optional)</label><input name="email" type="email" placeholder="you@example.com">
+        <label>Delivery address</label><textarea name="address" required placeholder="Door no, street, city, pincode"></textarea>
+        <div class="modal-actions"><button type="button" class="cancel" onclick="closeCheckout()">CANCEL</button><button class="place" type="submit">PLACE DEMO ORDER</button></div>
+      </form>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const products = [
+      {id:1,name:"Brass Kuthu Vilakku",category:"lamps",label:"BRASS & LAMPS",price:899,desc:"Traditional brass standing oil lamp.",image:"https://images.unsplash.com/photo-1604608672516-5f9c3b7f4a3d?auto=format&fit=crop&w=700&q=80"},
+      {id:2,name:"Traditional Brass Diya",category:"lamps",label:"BRASS & LAMPS",price:299,desc:"A beautiful diya for daily worship.",image:"https://images.unsplash.com/photo-1606293926075-69a00db0f3e8?auto=format&fit=crop&w=700&q=80"},
+      {id:3,name:"Premium Incense Sticks",category:"incense",label:"INCENSE",price:149,desc:"A soothing fragrance for your pooja room.",image:"https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=700&q=80"},
+      {id:4,name:"Pooja Thali Set",category:"pooja",label:"POOJA ITEMS",price:599,desc:"A traditional plate for your daily rituals.",image:"https://images.unsplash.com/photo-1604608672516-5f9c3b7f4a3d?auto=format&fit=crop&w=700&q=80"},
+      {id:5,name:"Decorative Urli Bowl",category:"decor",label:"HOME DECOR",price:749,desc:"Add a traditional touch to your entrance.",image:"https://images.unsplash.com/photo-1606293926075-69a00db0f3e8?auto=format&fit=crop&w=700&q=80"},
+      {id:6,name:"Camphor (Karpooram)",category:"pooja",label:"POOJA ITEMS",price:99,desc:"A pooja essential for your daily rituals.",image:"https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=700&q=80"},
+      {id:7,name:"Brass Bell",category:"lamps",label:"BRASS & LAMPS",price:349,desc:"A classic bell for your prayer space.",image:"https://images.unsplash.com/photo-1604608672516-5f9c3b7f4a3d?auto=format&fit=crop&w=700&q=80"},
+      {id:8,name:"Pooja Decoration Set",category:"decor",label:"HOME DECOR",price:449,desc:"Festive accents for a sacred corner.",image:"https://images.unsplash.com/photo-1606293926075-69a00db0f3e8?auto=format&fit=crop&w=700&q=80"}
+    ];
+    let cart = [];
+    const money = n => "₹" + n.toLocaleString("en-IN");
+    function renderProducts(filter="all"){
+      document.getElementById("products").innerHTML = products.filter(p=>filter==="all"||p.category===filter).map(p=>`
+        <article class="product reveal"><img src="${p.image}" alt="${p.name}" loading="lazy"><div class="product-info"><div class="category">${p.label}</div><h3>${p.name}</h3><div class="desc">${p.desc}</div><div class="price-row"><span class="price">${money(p.price)}</span><button class="add" onclick="addToCart(${p.id})">ADD TO BAG +</button></div></div></article>
+      `).join("");
+      observeReveals();
+    }
+    function addToCart(id){const item=cart.find(x=>x.id===id);item?item.qty++:cart.push({id,qty:1});updateCart();toast("Added to your shopping bag");}
+    function updateCart(){
+      document.getElementById("cartCount").textContent=cart.reduce((s,x)=>s+x.qty,0);
+      document.getElementById("cartTotal").textContent=money(cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0));
+      document.getElementById("cartItems").innerHTML=cart.length?cart.map(x=>{const p=products.find(z=>z.id===x.id);return `<div class="cart-item"><img src="${p.image}" alt=""><div><b>${p.name}</b><small>${money(p.price)} each</small><div class="qty"><button onclick="changeQty(${p.id},-1)">−</button>${x.qty}<button onclick="changeQty(${p.id},1)">+</button></div></div><button class="remove" onclick="removeItem(${p.id})">Remove</button></div>`}).join(""):'<p style="text-align:center;color:#8c755f;font-size:12px;padding:40px 0">Your bag is empty. Add something beautiful!</p>';
+    }
+    function changeQty(id,n){const x=cart.find(z=>z.id===id);if(x){x.qty+=n;if(x.qty<=0)cart=cart.filter(z=>z.id!==id)}updateCart()}
+    function removeItem(id){cart=cart.filter(x=>x.id!==id);updateCart()}
+    function openCart(){document.getElementById("cartPanel").classList.add("open");document.getElementById("overlay").classList.add("open")}
+    function closeCart(){document.getElementById("cartPanel").classList.remove("open");document.getElementById("overlay").classList.remove("open")}
+    function openCheckout(){if(!cart.length){toast("Your shopping bag is empty");return}closeCart();document.getElementById("checkoutModal").classList.add("open")}
+    function closeCheckout(){document.getElementById("checkoutModal").classList.remove("open")}
+    function toast(msg){const t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)}
+    document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");renderProducts(b.dataset.filter)}));
+    document.getElementById("checkoutForm").addEventListener("submit",e=>{
+      e.preventDefault();const data=Object.fromEntries(new FormData(e.target).entries());
+      const order={customer:data,items:cart.map(x=>({...products.find(p=>p.id===x.id),quantity:x.qty})),total:cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0)};
+      console.log("DEMO ORDER — connect a secure backend before accepting real orders:",order);
+      closeCheckout();cart=[];updateCart();e.target.reset();toast("Demo order prepared. No payment or order was submitted.");
+      alert("This is a front-end demo only. To accept real orders, connect this form to your PHP/MySQL backend and a payment gateway.");
+    });
+    function observeReveals(){
+      const io=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("show");io.unobserve(entry.target)}}),{threshold:.12});
+      document.querySelectorAll(".reveal:not(.show)").forEach(el=>io.observe(el));
+    }
+    document.getElementById("year").textContent=new Date().getFullYear();
+    renderProducts();updateCart();observeReveals();
+  </script>
+</body>
+</html>
